@@ -1,0 +1,21 @@
+:root {
+  --bg: #F7F3EC;
+  --surface: #FFFFFF;
+
+  --primary: #8B6B4A;
+  --primary-hover: #73553C;
+
+  --text: #2D2926;
+  --border: #DDD2C2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  font-family: Inter, sans-serif;
+}
